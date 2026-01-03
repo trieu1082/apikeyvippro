@@ -44,13 +44,13 @@ async function createPastefyPublicNote({ title, content }) {
       Authorization: `Bearer ${PASTEFY_TOKEN}`,
       "Content-Type": "application/json"
     },
-    body: JSON.stringify({
-      title,
-      content,
-      visibility: "public",
-      encrypted: false,
-      type: "text"
-    })
+body: JSON.stringify({
+  title,
+  content,
+  encrypted: false,
+  visibility: "UNLISTED", // hoặc "PUBLIC" nếu muốn public lên list
+  type: "PASTE"
+})
   });
 
   if (!r.ok) {
