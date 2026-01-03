@@ -13,9 +13,9 @@ const redis = Redis.fromEnv();
 const PORT = process.env.PORT || 3000;
 
 // ENV
-const PASTEFY_TOKEN = process.env.9CuH2X1vW8NRUv8JniTdblKMZ2G8RzfjeTror9e9SPErUbYZe5e0PiqVAQp2;
-const LINK4M_TOKEN = process.env.69590804d74e8d1ce9564fb7;
-const ADMIN_TOKEN = process.env.04102012;
+const PASTEFY_TOKEN = process.env.PASTEFY_TOKEN;
+const LINK4M_TOKEN  = process.env.LINK4M_TOKEN;
+const ADMIN_TOKEN   = process.env.ADMIN_TOKEN;
 
 // TTL
 const PENDING_TTL = 30 * 60;        // 30 phút
